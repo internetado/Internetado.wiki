@@ -1,1 +1,1 @@
-Welcome to the teste wiki!
+Welcome to the Internetado wiki!
